@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz 50 Questões - Platelmintos e Nematelmintos</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f4f4f4; padding: 20px; }
+    .quiz-container { background: #fff; padding: 20px; border-radius: 10px; max-width: 900px; margin: auto; }
+    h2 { color: #333; text-align: center; }
+    .question { margin-bottom: 20px; padding: 10px; border-bottom: 1px solid #ddd; border-radius: 5px; }
+    .question.correct { background-color: #d4edda; }
+    .question.wrong { background-color: #f8d7da; }
+    label { display: block; margin: 5px 0; cursor: pointer; }
+    button { margin-top: 20px; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; background: #007bff; color: #fff; font-size: 16px; }
+    .result { margin-top: 20px; font-weight: bold; font-size: 18px; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="quiz-container">
+    <h2>Quizzão dos Vermes 🪱 (50 Questões)</h2>
+    <form id="quizForm">
+
+      <!-- Questões 1 a 50 -->
+      <div class="question"><p>1) A forma achatada dos platelmintos está relacionada com a ausência de:</p>
+        <label><input type="radio" name="q1" value="A"> Sistema digestivo e excretor</label>
+        <label><input type="radio" name="q1" value="B"> Sistema respiratório e circulatório</label>
+        <label><input type="radio" name="q1" value="C"> Sistema excretor e circulatório</label>
+      </div>
+
+      <div class="question"><p>2) A elefantíase é causada por:</p>
+        <label><input type="radio" name="q2" value="A"> Nematódeos transmitidos por mosquitos</label>
+        <label><input type="radio" name="q2" value="B"> Platelmintos de vida livre</label>
+        <label><input type="radio" name="q2" value="C"> Protozoários da água</label>
+      </div>
+
+      <div class="question"><p>3) Exemplo de animal com tubo digestivo incompleto:</p>
+        <label><input type="radio" name="q3" value="A"> Planária</label>
+        <label><input type="radio" name="q3" value="B"> Minhoca</label>
+        <label><input type="radio" name="q3" value="C"> Nematódeo</label>
+      </div>
+
+      <div class="question"><p>4) Cisticercose ocorre quando o humano ingere:</p>
+        <label><input type="radio" name="q4" value="A"> Ovos da Taenia solium</label>
+        <label><input type="radio" name="q4" value="B"> Larvas de mosquitos</label>
+        <label><input type="radio" name="q4" value="C"> Cistos de protozoários</label>
+      </div>
+
+      <div class="question"><p>5) Hospedeiro intermediário da Taenia solium:</p>
+        <label><input type="radio" name="q5" value="A"> Porco</label>
+        <label><input type="radio" name="q5" value="B"> Boi</label>
+        <label><input type="radio" name="q5" value="C"> Galinha</label>
+      </div>
+
+      <div class="question"><p>6) Doença conhecida como “barriga d’água”:</p>
+        <label><input type="radio" name="q6" value="A"> Esquistossomose</label>
+        <label><input type="radio" name="q6" value="B"> Lombriga</label>
+        <label><input type="radio" name="q6" value="C"> Oxiuríase</label>
+      </div>
+
+      <div class="question"><p>7) A ausência de sistema circulatório nos platelmintos não é problema porque:</p>
+        <label><input type="radio" name="q7" value="A"> Fazem difusão pelo corpo achatado</label>
+        <label><input type="radio" name="q7" value="B"> Usam hemoglobina livre</label>
+        <label><input type="radio" name="q7" value="C"> Não precisam de nutrientes</label>
+      </div>
+
+      <div class="question"><p>8) Prevenção da ancilostomose:</p>
+        <label><input type="radio" name="q8" value="A"> Usar calçados</label>
+        <label><input type="radio" name="q8" value="B"> Cozinhar carne de porco</label>
+        <label><input type="radio" name="q8" value="C"> Tomar vacina</label>
+      </div>
+
+      <div class="question"><p>9) Característica exclusiva dos nematelmintos:</p>
+        <label><input type="radio" name="q9" value="A"> Tubo digestivo completo</label>
+        <label><input type="radio" name="q9" value="B"> Corpo achatado</label>
+        <label><input type="radio" name="q9" value="C"> Células-flama</label>
+      </div>
+
+      <div class="question"><p>10) Doença transmitida pelo mosquito Culex:</p>
+        <label><input type="radio" name="q10" value="A"> Filariose</label>
+        <label><input type="radio" name="q10" value="B"> Esquistossomose</label>
+        <label><input type="radio" name="q10" value="C"> Teníase</label>
+      </div>
+
+      <div class="question"><p>11) Órgão excretor dos platelmintos:</p>
+        <label><input type="radio" name="q11" value="A"> Células-flama</label>
+        <label><input type="radio" name="q11" value="B"> Túbulos de Malpighi</label>
+        <label><input type="radio" name="q11" value="C"> Rins</label>
+      </div>
+
+      <div class="question"><p>12) A doença popularmente chamada "amarelão" é:</p>
+        <label><input type="radio" name="q12" value="A"> Ancilostomose</label>
+        <label><input type="radio" name="q12" value="B"> Cisticercose</label>
+        <label><input type="radio" name="q12" value="C"> Esquistossomose</label>
+      </div>
+
+      <div class="question"><p>13) A lombriga humana (Ascaris lumbricoides) se reproduz:</p>
+        <label><input type="radio" name="q13" value="A"> No intestino delgado</label>
+        <label><input type="radio" name="q13" value="B"> No fígado</label>
+        <label><input type="radio" name="q13" value="C"> Nos pulmões</label>
+      </div>
+
+      <div class="question"><p>14) As planárias podem se reproduzir de forma:</p>
+        <label><input type="radio" name="q14" value="A"> Assexuada por laceração</label>
+        <label><input type="radio" name="q14" value="B"> Exclusivamente sexuada</label>
+        <label><input type="radio" name="q14" value="C"> Brotamento</label>
+      </div>
+
+      <div class="question"><p>15) A doença “bicho-geográfico” é causada por:</p>
+        <label><input type="radio" name="q15" value="A"> Larvas de ancilóstomos</label>
+        <label><input type="radio" name="q15" value="B"> Larvas de mosquitos</label>
+        <label><input type="radio" name="q15" value="C"> Bactérias da pele</label>
+      </div>
+
+      <div class="question"><p>16) A fecundação das planárias é:</p>
+        <label><input type="radio" name="q16" value="A"> Cruzada e interna</label>
+        <label><input type="radio" name="q16" value="B"> Externa</label>
+        <label><input type="radio" name="q16" value="C"> Apenas assexuada</label>
+      </div>
+
+      <div class="question"><p>17) O ciclo da esquistossomose envolve como hospedeiro intermediário:</p>
+        <label><input type="radio" name="q17" value="A"> Caramujo Biomphalaria</label>
+        <label><input type="radio" name="q17" value="B"> Mosquito</label>
+        <label><input type="radio" name="q17" value="C"> Porco</label>
+      </div>
+
+      <div class="question"><p>18) Os nematelmintos apresentam corpo:</p>
+        <label><input type="radio" name="q18" value="A"> Cilíndrico e alongado</label>
+        <label><input type="radio" name="q18" value="B"> Achatado</label>
+        <label><input type="radio" name="q18" value="C"> Segmentado</label>
+      </div>
+
+      <div class="question"><p>19) Medida preventiva contra a ascaridíase:</p>
+        <label><input type="radio" name="q19" value="A"> Lavar bem os alimentos</label>
+        <label><input type="radio" name="q19" value="B"> Usar repelente</label>
+        <label><input type="radio" name="q19" value="C"> Tomar vacina</label>
+      </div>
+
+      <div class="question"><p>20) Os platelmintos são os primeiros animais a apresentar:</p>
+        <label><input type="radio" name="q20" value="A"> Simetria bilateral</label>
+        <label><input type="radio" name="q20" value="B"> Sistema circulatório</label>
+        <label><input type="radio" name="q20" value="C"> Corpo segmentado</label>
+      </div>
+
+      <div class="question"><p>21) Nematelmintos possuem reprodução:</p>
+        <label><input type="radio" name="q21" value="A"> Sexuada, com sexos separados</label>
+        <label><input type="radio" name="q21" value="B"> Assexuada apenas</label>
+        <label><input type="radio" name="q21" value="C"> Brotamento</label>
+      </div>
+
+      <div class="question"><p>22) A tênia adulta vive no:</p>
+        <label><input type="radio" name="q22" value="A"> Intestino humano</label>
+        <label><input type="radio" name="q22" value="B"> Fígado humano</label>
+        <label><input type="radio" name="q22" value="C"> Sangue</label>
+      </div>
+
+      <div class="question"><p>23) Doença provocada por Enterobius vermicularis:</p>
+        <label><input type="radio" name="q23" value="A"> Enterobíase (oxiuríase)</label>
+        <label><input type="radio" name="q23" value="B"> Esquistossomose</label>
+        <label><input type="radio" name="q23" value="C"> Ancilostomose</label>
+      </div>
+
+      <div class="question"><p>24) As tênias não possuem sistema digestivo porque:</p>
+        <label><input type="radio" name="q24" value="A"> Absorvem nutrientes já digeridos do hospedeiro</label>
+        <label><input type="radio" name="q24" value="B"> Produzem seu próprio alimento</label>
+        <label><input type="radio" name="q24" value="C"> Não precisam de energia</label>
+      </div>
+
+      <div class="question"><p>25) A esquistossomose é transmitida ao humano por meio de:</p>
+        <label><input type="radio" name="q25" value="A"> Penetração ativa de larvas na pele</label>
+        <label><input type="radio" name="q25" value="B"> Ingestão de carne crua</label>
+        <label><input type="radio" name="q25" value="C"> Picada de mosquito</label>
+      </div>
+
+      <div class="question"><p>26) A reprodução dos nematelmintos é:</p>
+        <label><input type="radio" name="q26" value="A"> Interna</label>
+        <label><input type="radio" name="q26" value="B"> Externa</label>
+        <label><input type="radio" name="q26" value="C"> Brotamento</label>
+      </div>
+
+      <div class="question"><p>27) O nome popular da Taenia saginata é:</p>
+        <label><input type="radio" name="q27" value="A"> Solitária do boi</label>
+        <label><input type="radio" name="q27" value="B"> Solitária do porco</label>
+        <label><input type="radio" name="q27" value="C"> Solitária da galinha</label>
+      </div>
+
+      <div class="question"><p>28) O bicho-geográfico deixa lesões na pele em formato:</p>
+        <label><input type="radio" name="q28" value="A"> Serpenteante</label>
+        <label><input type="radio" name="q28" value="B"> Circular</label>
+        <label><input type="radio" name="q28" value="C"> Estrela</label>
+      </div>
+
+      <div class="question"><p>29) O saneamento básico é fundamental para prevenir:</p>
+        <label><input type="radio" name="q29" value="A"> Verminoses intestinais</label>
+        <label><input type="radio" name="q29" value="B"> Resfriados</label>
+        <label><input type="radio" name="q29" value="C"> Dengue</label>
+      </div>
+
+      <div class="question"><p>30) A larva migrans visceral é causada por:</p>
+        <label><input type="radio" name="q30" value="A"> Larvas de Toxocara</label>
+        <label><input type="radio" name="q30" value="B"> Mosquito Culex</label>
+        <label><input type="radio" name="q30" value="C"> Schistosoma</label>
+      </div>
+
+      <!-- Questões que você já me passou -->
+      <div class="question"><p>31) Estrutura responsável pela fixação da tênia na parede intestinal:</p>
+        <label><input type="radio" name="q31" value="A"> Escólex</label>
+        <label><input type="radio" name="q31" value="B"> Proglote</label>
+        <label><input type="radio" name="q31" value="C"> Célula-flama</label>
+      </div>
+
+      <div class="question"><p>32) A ancilostomose pode causar:</p>
+        <label><input type="radio" name="q32" value="A"> Anemia</label>
+        <label><input type="radio" name="q32" value="B"> Hepatite</label>
+        <label><input type="radio" name="q32" value="C"> Diabetes</label>
+      </div>
+
+      <div class="question"><p>33) A oxiuríase é diagnosticada principalmente em:</p>
+        <label><input type="radio" name="q33" value="A"> Crianças</label>
+        <label><input type="radio" name="q33" value="B"> Adultos</label>
+        <label><input type="radio" name="q33" value="C"> Idosos</label>
+      </div>
+
+      <div class="question"><p>34) A tênias são:</p>
+        <label><input type="radio" name="q34" value="A"> Platelmintos da Classe Cestoda</label>
+        <label><input type="radio" name="q34" value="B"> Nematódeos do intestino</label>
+        <label><input type="radio" name="q34" value="C"> Protozoários intestinais</label>
+      </div>
+
+      <div class="question"><p>35) Hospedeiro intermediário da Taenia saginata:</p>
+        <label><input type="radio" name="q35" value="A"> Boi</label>
+        <label><input type="radio" name="q35" value="B"> Porco</label>
+        <label><input type="radio" name="q35" value="C"> Homem</label>
+      </div>
+
+      <div class="question"><p>36) Verminose que provoca prurido anal noturno:</p>
+        <label><input type="radio" name="q36" value="A"> Oxiuríase</label>
+        <label><input type="radio" name="q36" value="B"> Ascaridíase</label>
+        <label><input type="radio" name="q36" value="C"> Filariose</label>
+      </div>
+
+      <div class="question"><p>37) O filo dos nematelmintos é:</p>
+        <label><input type="radio" name="q37" value="A"> Nematoda</label>
+        <label><input type="radio" name="q37" value="B"> Annelida</label>
+        <label><input type="radio" name="q37" value="C"> Platyhelminthes</label>
+      </div>
+
+      <div class="question"><p>38) A esquistossomose é causada por:</p>
+        <label><input type="radio" name="q38" value="A"> Schistosoma mansoni</label>
+        <label><input type="radio" name="q38" value="B"> Ascaris lumbricoides</label>
+        <label><input type="radio" name="q38" value="C"> Taenia solium</label>
+      </div>
+
+      <div class="question"><p>39) A transmissão da teníase ocorre por:</p>
+        <label><input type="radio" name="q39" value="A"> Ingestão de carne malcozida contaminada</label>
+        <label><input type="radio" name="q39" value="B"> Penetração ativa de larvas na pele</label>
+        <label><input type="radio" name="q39" value="C"> Picada de inseto</label>
+      </div>
+
+      <div class="question"><p>40) O sistema nervoso das planárias é:</p>
+        <label><input type="radio" name="q40" value="A"> Ganglionar, com cordões nervosos</label>
+        <label><input type="radio" name="q40" value="B"> Difuso, como nos cnidários</label>
+        <label><input type="radio" name="q40" value="C"> Ausente</label>
+      </div>
+
+      <div class="question"><p>41) As proglotes das tênias são estruturas de:</p>
+        <label><input type="radio" name="q41" value="A"> Reprodução</label>
+        <label><input type="radio" name="q41" value="B"> Locomoção</label>
+        <label><input type="radio" name="q41" value="C"> Digestão</label>
+      </div>
+
+      <div class="question"><p>42) Os nematelmintos possuem tubo digestório:</p>
+        <label><input type="radio" name="q42" value="A"> Completo (boca e ânus)</label>
+        <label><input type="radio" name="q42" value="B"> Incompleto (apenas boca)</label>
+        <label><input type="radio" name="q42" value="C"> Ausente</label>
+      </div>
+
+      <div class="question"><p>43) O caramujo Biomphalaria atua como:</p>
+        <label><input type="radio" name="q43" value="A"> Hospedeiro intermediário</label>
+        <label><input type="radio" name="q43" value="B"> Hospedeiro definitivo</label>
+        <label><input type="radio" name="q43" value="C"> Vetor mecânico</label>
+      </div>
+
+      <div class="question"><p>44) Parasita que pode atingir até 40 cm no intestino humano:</p>
+        <label><input type="radio" name="q44" value="A"> Ascaris lumbricoides</label>
+        <label><input type="radio" name="q44" value="B"> Schistosoma mansoni</label>
+        <label><input type="radio" name="q44" value="C"> Oxiurus</label>
+      </div>
+
+      <div class="question"><p>45) A profilaxia da esquistossomose NÃO inclui:</p>
+        <label><input type="radio" name="q45" value="A"> Eliminação de caramujos</label>
+        <label><input type="radio" name="q45" value="B"> Uso de calçados</label>
+        <label><input type="radio" name="q45" value="C"> Tratamento de esgoto</label>
+      </div>
+
+      <div class="question"><p>46) A filariose pode causar:</p>
+        <label><input type="radio" name="q46" value="A"> Inchaço crônico dos membros</label>
+        <label><input type="radio" name="q46" value="B"> Úlceras gástricas</label>
+        <label><input type="radio" name="q46" value="C"> Tosse crônica</label>
+      </div>
+
+      <div class="question"><p>47) Classe de platelmintos de vida livre:</p>
+        <label><input type="radio" name="q47" value="A"> Turbellaria</label>
+        <label><input type="radio" name="q47" value="B"> Trematoda</label>
+        <label><input type="radio" name="q47" value="C"> Cestoda</label>
+      </div>
+
+      <div class="question"><p>48) Classe de platelmintos parasitas internos como a tênia:</p>
+        <label><input type="radio" name="q48" value="A"> Cestoda</label>
+        <label><input type="radio" name="q48" value="B"> Turbellaria</label>
+        <label><input type="radio" name="q48" value="C"> Oligochaeta</label>
+      </div>
+
+      <div class="question"><p>49) Doença que pode ser evitada cozinhando bem a carne bovina:</p>
+        <label><input type="radio" name="q49" value="A"> Teníase por Taenia saginata</label>
+        <label><input type="radio" name="q49" value="B"> Esquistossomose</label>
+        <label><input type="radio" name="q49" value="C"> Ancilostomose</label>
+      </div>
+
+      <div class="question"><p>50) O grande número de ovos produzidos por parasitas é importante porque:</p>
+        <label><input type="radio" name="q50" value="A"> A chance de sobrevivência aumenta</label>
+        <label><input type="radio" name="q50" value="B"> Os ovos substituem o hospedeiro</label>
+        <label><input type="radio" name="q50" value="C"> Reduzem a competição</label>
+      </div>
+
+      <button type="button" onclick="checkAnswers()">Verificar respostas</button>
+      <div class="result" id="result"></div>
+    </form>
+  </div>
+
+  <script>
+    const answers = {
+      q1: "B", q2: "A", q3: "A", q4: "A", q5: "A", q6: "A",
+      q7: "A", q8: "A", q9: "A", q10: "A", q11: "A", q12: "A",
+      q13: "A", q14: "A", q15: "A", q16: "A", q17: "A", q18: "A",
+      q19: "A", q20: "A", q21: "A", q22: "A", q23: "A", q24: "A",
+      q25: "A", q26: "A", q27: "A", q28: "A", q29: "A", q30: "A",
+      q31: "A", q32: "A", q33: "A", q34: "A", q35: "A", q36: "A",
+      q37: "A", q38: "A", q39: "A", q40: "A", q41: "A", q42: "A",
+      q43: "A", q44: "A", q45: "B", q46: "A", q47: "A", q48: "A",
+      q49: "A", q50: "A"
+    };
+
+    function checkAnswers() {
+      let score = 0;
+      for (let i = 1; i <= 50; i++) {
+        const q = document.getElementsByName('q'+i);
+        let answered = false;
+        for (let option of q) {
+          if (option.checked) {
+            answered = true;
+            const questionDiv = option.closest('.question');
+            if (option.value === answers['q'+i]) {
+              questionDiv.classList.add('correct');
+              questionDiv.classList.remove('wrong');
+              score++;
+            } else {
+              questionDiv.classList.add('wrong');
+              questionDiv.classList.remove('correct');
+            }
+          }
+        }
+        if (!answered) {
+          const questionDiv = document.getElementsByName('q'+i)[0].closest('.question');
+          questionDiv.classList.add('wrong');
+        }
+      }
+      document.getElementById('result').innerText = `Você acertou ${score} de 50 questões!`;
+    }
+  </script>
+</body>
+</html>
